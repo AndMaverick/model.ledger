@@ -136,7 +136,7 @@ python -m unittest discover -s tests -t . -v
 - The example rates are illustrative, not any provider's price list. Load your own price book and check it against your contract before relying on a number.
 - The ledger shows tampering after the fact. It does not prevent it, and it does not authenticate who wrote the events: pin the head somewhere the writer cannot edit.
 
-**Related repositories:** [token.econ](https://github.com/AndMaverick/token.econ) turns the cost of a call into margin per user. [route.sense](https://github.com/AndMaverick/route.sense) chooses the model that earns its price. [mao-framework](https://github.com/AndMaverick/mao-framework) meters every attempt in exact decimals and writes a hash chained audit log for governed runs.
+**Related repositories:** [token.econ](https://github.com/AndMaverick/token.econ) turns the cost of a call into margin per user. route.sense (a proprietary AndMaverick product) chooses the model that earns its price. [mao-framework](https://github.com/AndMaverick/mao-framework) meters every attempt in exact decimals and writes a hash chained audit log for governed runs.
 
 Part of a set of small, tested tools for running AI in production, alongside [mao-framework](https://github.com/AndMaverick/mao-framework). MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
