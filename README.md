@@ -144,4 +144,25 @@ Part of a set of small, tested tools for running AI in production, alongside [ma
 
 **Read the thinking:** [The Meter Is Running. Nobody Built the Architecture to Stop It.](https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it?utm_source=github&utm_medium=repo&utm_campaign=model.ledger)
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Money** in the AndMaverick body of work. Where AI spend goes, whether it pays back, and which model earns its cost.
+
+**Read:**
+
+- [The Meter Is Running. Nobody Built the Architecture to Stop It.](https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it)
+
+**Next to this:**
+
+- [mao-framework](https://github.com/AndMaverick/mao-framework). MAO sets a budget per step. model.ledger accounts for what was spent.
+- [token.econ](https://github.com/AndMaverick/token.econ). model.ledger says where the bill went. token.econ says whether the product earns it back.
+- [token-ledger](https://github.com/AndMaverick/token-ledger). Two views of the same invoice: per-call accounting, and attributed unit economics from a usage export.
+- [transaction.engine](https://github.com/AndMaverick/transaction.engine). The same discipline at two scales: every unit accounted for, to the last decimal.
+
+**The problem area behind it:** money movement and ledgers. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If your AI spend is outrunning your results, that is an architecture problem, and it is solvable. I am happy to look at it with you. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=model.ledger).
